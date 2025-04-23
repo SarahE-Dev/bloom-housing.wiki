@@ -15,7 +15,6 @@ This Wiki serves to:
 
 - **[Meeting Notes](./Meeting-Notes)** – Detailed summaries of our weekly/monthly meetings.
 - **[Decision Log](./Central-Decision-Log)** – A living document of final decisions made.
-- **[Action Items](./Action-Items)** – Tasks assigned and their current status.
 - **[Templates](./Templates)** – Reusable formats for consistency in documentation.
 
 ---
