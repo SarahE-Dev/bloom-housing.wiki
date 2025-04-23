@@ -1,0 +1,82 @@
+# Meeting Notes – 4/22/205
+  
+**Participants:** Bryan S., Sarah E., Ryan P., Darien D., and Nashid M.
+
+## Agenda
+- Data Anonymization
+- Features -> Race
+- Utilizing Docker
+
+## Discussion Summary
+- **Data Anonymization:** Question: Where should data anonymization occur—prior to the API call to the microservice, or within the microservice itself?
+Sarah E. and Darien D. raised concerns about error handling and testing the form submission before the API call, suggesting that these processes be addressed early in the data flow.
+ 
+- **Feature Inclusion – Race:** Question: Should Race be included as a feature in the model? In efforts to mitigate bias, how might the inclusion of Race impact the "at-risk" score/result? 
+Ryan P. and Darien D. expressed opposition to using Race as a model feature. Sarah E., Bryan S., and Nashid M. recommended documenting the impact of Race within the two datasets on the model’s outcome in order to assess its influence more objectively.
+
+- **Utilizing Docker** Question: Should we use Docker to containerize the Microservice?
+Bryan S. raised the question of confirming Docker usage for the microservice. Sarah E. had already incorporated Docker in the model mockup. Darien D., Ryan P., and Nashid M. agreed that using a Docker container would facilitate easier integration.
+
+## Decisions Made
+- ✅ Decision 1 - The group agreed to anonymize data prior to the API call to the microservice.
+- ✅ Decision 2 - Sarah E. and Darien D. will address error handling and testing of the form submission at a later date.
+- ✅ Decision 3 - Bryan S. and Nashid M. will compare datasets to document the potential impact of including Race as a model feature.
+- ✅ Decision 4 - The group agreed to use Docker to containerize the microservice for easier integration.
+
+## Action Items
+- [ ] Error Handling & Testing – Sarah E. and Darien D. – Due Date: TBD
+- [ ] Race Feature Documation & Determination – Bryan S. and Nashid M. – Due Date May 1st
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
