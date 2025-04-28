@@ -34,9 +34,8 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 
 ## Agenda
 - Form Submission
-- Reasoning Documentation
 - Slide Deck
-- MPV
+- MVP
 - Visualizations
 - Model
 
@@ -44,8 +43,16 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 - **Form Submission:** Question: What is the reasoning behind requesting additional demographic questions (sex/education level/LGBTQ status)?
 Bryan S. presented the "Shaping Form Submission" Jupyter Notebook analysis, which provided insights into the potential impact of asking these additional demographic questions. Following the presentation, Sarah E. inquired about how the findings were framed and presented.
 
-- **Reasoning Documentation:** Question: Reasoning to request addition questions (sex / education level / LGBTQ)?
-Bryan S. presented the Shaping Form Submission Jupiter Notebook that provided insight into the impact of asking the additional questions. Sarah E. inquired about the framing of the presentation.
+- **Slide Deck:** Question: N/A
+Darien D. walked everyone through updates to the slide order and content. Initially, Sarah E. and Darien D. wanted to retain the slide titled "The Disproportionate Impact on Vulnerable Communities." However, Nashid M. questioned this decision, arguing that if the team had decided not to use race/ethnicity as a feature in their analysis, it seemed inconsistent to include this information in the presentation.
+
+- **MVP:** Question: What information should we display to the Applicant? 
+A discussion emerged regarding how to present risk assessment results to applicants:
+Sarah E. advocated for showing the "at-risk" score or Boolean value directly to applicants, expressing concerns about oversimplifying the model's results when communicating with other stakeholders. 
+Nashid M. countered that providing a raw score or Boolean value to applicants would offer little practical value. 
+Bryan S. and Darien D. suggested a middle-ground approach for an effective MVP: returning two different sets of resources based on the "at-risk" score/Boolean value without necessarily showing the score itself. 
+Sarah E. raised additional concerns about aggregating resource data and questioned whether presenting the model's results should be treated as a proof of concept. 
+Nashid M. proposed a compromise for the MVP presentation: demonstrating both approaches to show how the model works while explaining the reasoning behind displaying specific sets of resources to different applicants.
 
 
 
