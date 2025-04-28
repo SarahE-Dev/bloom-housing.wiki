@@ -33,6 +33,12 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 **Participants:** Bryan S., Sarah E., Ryan P., Darien D., and Nashid M.
 
 ## Agenda
+- Form Submission
+- Reasoning Documentation
+- Slide Deck
+- MPV
+- Visualizations
+- Model
 
 
 
