@@ -24,8 +24,8 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 - ✅ Decision 4 - The group agreed to use Docker to containerize the microservice for easier integration.
 
 ## Action Items
-- [ ] Error Handling & Testing – Sarah E. and Darien D. – Due Date: TBD
-- [ ] Race Feature Documation & Determination – Bryan S. and Nashid M. – Due Date May 1st
+- --- Error Handling & Testing – Sarah E. and Darien D. – Due Date: TBD
+- [X] Race Feature Documation & Determination – Bryan S. and Nashid M. – Due Date May 1st
 
 
 # Meeting Notes – 4/27/2025
@@ -40,10 +40,12 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 - Visualizations
 - Model
 
+## Discussion Summary
+- **Form Submission:** Question: What is the reasoning behind requesting additional demographic questions (sex/education level/LGBTQ status)?
+Bryan S. presented the "Shaping Form Submission" Jupyter Notebook analysis, which provided insights into the potential impact of asking these additional demographic questions. Following the presentation, Sarah E. inquired about how the findings were framed and presented.
 
-
-
-
+- **Reasoning Documentation:** Question: Reasoning to request addition questions (sex / education level / LGBTQ)?
+Bryan S. presented the Shaping Form Submission Jupiter Notebook that provided insight into the impact of asking the additional questions. Sarah E. inquired about the framing of the presentation.
 
 
 
