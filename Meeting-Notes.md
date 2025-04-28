@@ -54,11 +54,20 @@ Bryan S. and Darien D. suggested a middle-ground approach for an effective MVP: 
 Sarah E. raised additional concerns about aggregating resource data and questioned whether presenting the model's results should be treated as a proof of concept. 
 Nashid M. proposed a compromise for the MVP presentation: demonstrating both approaches to show how the model works while explaining the reasoning behind displaying specific sets of resources to different applicants.
 
+- **Visualizations:** Question: Should a separate container be created to house the data for visualization?
+Bryan S. initiated a discussion on potential visualization approaches for different stakeholders. Sarah E. proposed housing anonymized data to support these visualizations. In response, Nashid M. raised concerns about the storage requirements for maintaining both application data and anonymized data, as well as the additional computational resources needed to run aggregations on the anonymized dataset after initial model results.
 
+- **Model:** Question: N/A
+After fitting the dataset to multiple different models, Bryan S. indicated he is leaning toward implementing a classification model for the initial framework, while remaining open to further testing and refinement.
 
+## Decisions Made
+- ✅ Decision 1 - The group agreed to table the request for adding additional questions to the application form.
+- ✅ Decision 2 - The group agreed to present resources based on the "at-risk" results and the actual results via console log during the MVP presentation.
+- ✅ Decision 3 - The group will iterate on the slide deck to accommodate some of the new ideas and concepts. 
+- ✅ Decision 4 - The group agreed to table the visualization concept until after the MVP presentation.
 
-
-
+## Action Items
+- [ ] Slide Deck (WIP) - Group - Due Date May 4th
 
 
 
