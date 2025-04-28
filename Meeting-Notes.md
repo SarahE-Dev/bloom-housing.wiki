@@ -28,7 +28,11 @@ Bryan S. raised the question of confirming Docker usage for the microservice. Sa
 - [ ] Race Feature Documation & Determination – Bryan S. and Nashid M. – Due Date May 1st
 
 
+# Meeting Notes – 4/27/2025
+  
+**Participants:** Bryan S., Sarah E., Ryan P., Darien D., and Nashid M.
 
+## Agenda
 
 
 
