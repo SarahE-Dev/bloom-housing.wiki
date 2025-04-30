@@ -10,4 +10,4 @@
 | 04/27/2025 | Resources based on the "at-risk" & results via console log    | All Members | Consensus |
 | 04/27/2025 | Iterate on the slide deck                                     | All Members | Consensus |
 | 04/27/2025 | Table the visualization concept                               | All Members | Consensus |
-|------------|-------------------------------------------------------|-------------|-----------|
+|------------|-------------------------------------------------|-------------|-----------|
