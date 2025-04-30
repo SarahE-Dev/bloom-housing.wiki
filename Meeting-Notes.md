@@ -67,16 +67,31 @@ After fitting the dataset to multiple different models, Bryan S. indicated he is
 - ✅ Decision 4 - The group agreed to table the visualization concept until after the MVP presentation.
 
 ## Action Items
-- [ ] Slide Deck (WIP) - Group - Due Date May 4th
+- [x] Slide Deck (WIP) - Group - Due Date May 4th
 
 
+# Meeting Notes – 4/29/2025
+  
+**Participants:** Bryan S., Sarah E., Darien D., and Nashid M.
 
+## Agenda
+- Feature Justification Documentation
+- Presentation Flow
 
+## Discussion Summary
+- **Feature Justification Documentation:** Question: Where should the feature justification documentation be stored?
+Nashid M. proposed storing it in the Wiki, while Sarah E. recommended placing it in the documentation folder within the repository.
 
+- **Presentation Flow:** Question: N/A
+The group agreed on the need to refine the presentation flow. Sarah E. asked when the MVP should be presented, and Bryan S. inquired about who should present it. Darien D. suggested using a story to hook the audience, and Bryan S. proposed framing the model as a tool to capture missed opportunities.
 
+## Decisions Made
+- ✅ Decision 1 - The group agreed that Feature Justification Documentation should be pushed into the repository.
+- ✅ Decision 2 - The group agreed that Sarah E. will present the MVP.
+- ✅ Decision 3 - The group will continue to iterate on the slide deck to accommodate some of the new ideas and concepts. 
 
-
-
+## Action Items
+N/A
 
 
 
