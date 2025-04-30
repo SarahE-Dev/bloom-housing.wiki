@@ -11,3 +11,6 @@
 | 04/27/2025 | Iterate on the slide deck                                     | All Members | Consensus |
 | 04/27/2025 | Table the visualization concept                               | All Members | Consensus |
 |------------|------------------------------------------------|-------------|-----------|
+| 04/29/2025 | Feature Justification Documentation into the repository | All Members | Consensus|
+| 04/29/2025 | Sarah E. will present the MVP.      | All Members | Consensus|
+| ---------- | -----------------------------------------------|-------------|-----------|
