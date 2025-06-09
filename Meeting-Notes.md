@@ -94,16 +94,30 @@ The group agreed on the need to refine the presentation flow. Sarah E. asked whe
 N/A
 
 
+# Meeting Notes – 5/27/2025
+  
+**Participants:** Bryan S., Sarah E., Ryan P., Darien D., and Nashid M.
 
+## Agenda
+- Admin Access (Jurisdiction)
+- Google Analytics 4
+- Clustering Modeling
 
+## Discussion Summary
+- **Admin Access (Jurisdictions):** Question: In building out admin access, how should the jurisdictional access hierarchy be framed out?
+Sarah E. posed this question to Colin B. and Adrien Y. (Exygy mentors). Colin B. provide a demonstration of how the hierarchy is setup within Bloom Housing application. Colin B. suggested that Admin access should start at the Administrator Level and work its way down. He provided an example of aggregating all applications then breaking them out to those who are applying within current jurisdiction to those who are applying outside of their jurisdiction.
 
+- **Google Analytics 4:** Question: How is Google Analytics 4 (GA4) used within Exygy products, and could Team 4 have access to Exygy's GA4 account?
+Nashid M. referenced a previous conversation that the team had with the Exygy mentors, where they spoke to using GA4 for analytics and presentation purposes. Darien D. ask if we could have access to Exygy's GA4 account to help build out a feature of tracking most used resource links.
 
+- **Cluster Modeling:** Question: Bryan S. share clustering modeling documents with the team.
 
+## Decisions Made
+- ✅ Decision 1 - Darien D. will create a free GA4 account to track resource usage.
+- ✅ Decision 2 - As a team we decided to use the Clustering Modeling to generate the "at-risk" score.
 
-
-
-
-
+## Action Items
+N/A
 
 
 
