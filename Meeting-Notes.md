@@ -114,7 +114,7 @@ Nashid M. referenced a previous conversation that the team had with the Exygy me
 
 ## Decisions Made
 - ✅ Decision 1 - Darien D. will create a free GA4 account to track resource usage.
-- ✅ Decision 2 - As a team we decided to use the Clustering Modeling to generate the "at-risk" score.
+- ✅ Decision 2 - As a team we decided not to use the Clustering Modeling to generate the "at-risk" score.
 
 ## Action Items
 N/A
